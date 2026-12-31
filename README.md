@@ -1,20 +1,53 @@
-<img src="banner.svg" width="100%" alt="Akarshit: web interfaces, Android and open source">
+<div align="center">
+<img src="skyline.svg" width="100%" alt="Akarshit: student, developer, Android tinkerer"/>
+</div>
 
-I'm a student in India building for the web and tinkering with Android: custom ROMs, root and Linux.
+## 🎯 About Me
 
-<sub>OPEN SOURCE</sub>
+<table>
+<tr>
+<td width="60%" valign="top">
 
-<a href="https://github.com/LunarisPacman/packages_apps_Dialer/pull/2"><img src="pr.svg" width="100%" alt="Merged pull request to Lunaris AOSP Dialer: call filters in Recents"></a>
+```js
+const akarshit = {
+    role: "Student",
+    location: "India",
+    building: [
+        "AI-themed web apps",
+        "Landing pages",
+        "Android apps"
+    ],
+    learning: ["DSA", "JavaScript"],
+    code: ["C", "C++", "JS", "React", "Python", "SQL"],
+    hobbies: ["Custom ROMs", "Rooting", "Linux"],
+    hackathons: "Smart India Hackathon"
+};
+```
 
-<sub>SELECTED WORK</sub>
+</td>
+<td width="40%" valign="middle">
+<img src="terminal.svg" width="100%" alt="Terminal art"/>
+</td>
+</tr>
+</table>
 
-<p>
-<a href="https://github.com/akarshit-21/ai-mood-music-curator"><img src="music.svg" width="49%" alt="AI Mood Music Curator"></a>
-<a href="https://github.com/akarshit-21/Adaptive-Skill-Path-Generator"><img src="skill.svg" width="49%" alt="Adaptive Skill Path Generator"></a>
-<a href="https://github.com/akarshit-21/pokemon-landing-page"><img src="pokemon.svg" width="49%" alt="Pokémon Landing Page"></a>
-<a href="https://github.com/akarshit-21/reload-agency-landing-page"><img src="reload.svg" width="49%" alt="Reload Agency Landing Page"></a>
-</p>
+## 🛠️ Tech Stack
 
-<sub>TOOLKIT</sub>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,js,react,py,html,css,tailwind,androidstudio,linux,mint,git,github,vscode&perline=7" alt="C, C++, JavaScript, React, Python, HTML, CSS, Tailwind, Android Studio, Linux, Mint, Git, GitHub, VS Code"/>
+</div>
 
-C · C++ · JavaScript · Python · SQL · React · HTML · CSS · Tailwind · Git · Linux · Android Studio
+## 🌍 Open Source Contributions
+
+- **Lunaris AOSP: Android Dialer**
+  - Added incoming and outgoing call filters to the Recents screen.
+  - [PR #2, merged](https://github.com/LunarisPacman/packages_apps_Dialer/pull/2)
+
+## 🚀 Projects
+
+| Project | Built with |
+|---|---|
+| [ai-mood-music-curator](https://github.com/akarshit-21/ai-mood-music-curator) | JavaScript |
+| [Adaptive-Skill-Path-Generator](https://github.com/akarshit-21/Adaptive-Skill-Path-Generator) | JavaScript |
+| [pokemon-landing-page](https://github.com/akarshit-21/pokemon-landing-page) | HTML, CSS, Tailwind |
+| [reload-agency-landing-page](https://github.com/akarshit-21/reload-agency-landing-page) | HTML |
