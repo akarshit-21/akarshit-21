@@ -17,10 +17,9 @@ const akarshit = {
         "Landing pages",
         "Android apps"
     ],
-    learning: ["DSA", "JavaScript"],
+    learning: ["DSA", "JavaScript","React"],
     code: ["C", "C++", "JS", "React", "Python", "SQL"],
-    hobbies: ["Custom ROMs", "Rooting", "Linux"],
-    hackathons: "Smart India Hackathon"
+    hobbies: ["Custom ROMs", "Rooting", "Linux"]
 };
 ```
 
