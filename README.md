@@ -1,29 +1,40 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=200&section=header&text=Akarshit&fontSize=60&fontColor=ffffff&desc=Student%20%7C%20Developer%20%7C%20Android%20Tinkerer&descSize=18&descAlignY=58" width="100%" alt="Akarshit banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=A371F7&center=true&vCenter=true&width=500&lines=Hi+there+%F0%9F%91%8B;I+build+things+and+flash+ROMs;DSA+%7C+JavaScript+%7C+Android" alt="Typing intro"/>
-
+<img src="banner.svg" width="100%" alt="Akarshit: student, developer, Android tinkerer"/>
 </div>
 
 ## 🎯 About Me
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
 ```js
 const akarshit = {
     role: "Student",
-    location: "India 🇮🇳",
-    building: ["AI-themed web apps", "Landing pages", "Android apps"],
-    learning: ["Data Structures & Algorithms", "JavaScript"],
-    code: ["C", "C++", "JavaScript", "Python", "SQL", "HTML", "CSS"],
+    location: "India",
+    building: [
+        "AI-themed web apps",
+        "Landing pages",
+        "Android apps"
+    ],
+    learning: ["DSA", "JavaScript"],
+    code: ["C", "C++", "JS", "Python", "SQL"],
     hobbies: ["Custom ROMs", "Rooting", "Linux"],
-    hackathons: "Smart India Hackathon, team Rushliners"
+    hackathons: "SIH, team Rushliners"
 };
 ```
+
+</td>
+<td width="40%" valign="middle">
+<img src="terminal.svg" width="100%" alt="Terminal art"/>
+</td>
+</tr>
+</table>
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,js,py,html,css,tailwind,androidstudio,linux,mint,git,github,vscode&perline=6" alt="C, C++, JavaScript, Python, HTML, CSS, Tailwind, Android Studio, Linux, Mint, Git, GitHub, VS Code"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,js,py,html,css,tailwind,androidstudio,linux,mint,git,github,vscode&perline=7" alt="C, C++, JavaScript, Python, HTML, CSS, Tailwind, Android Studio, Linux, Mint, Git, GitHub, VS Code"/>
 </div>
 
 ## 🚀 Projects
