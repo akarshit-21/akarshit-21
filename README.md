@@ -1,62 +1,20 @@
-<div align="center">
-<img src="banner.svg" width="100%" alt="Akarshit: student, developer, Android tinkerer"/>
-</div>
+<img src="banner.svg" width="100%" alt="Akarshit: web interfaces, Android and open source">
 
-## 🎯 About Me
+I'm a student in India building for the web and tinkering with Android: custom ROMs, root and Linux.
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<sub>OPEN SOURCE</sub>
 
-```js
-const akarshit = {
-    role: "Student",
-    location: "India",
-    building: [
-        "AI-themed web apps",
-        "Landing pages",
-        "Android apps"
-    ],
-    learning: ["DSA", "JavaScript"],
-    code: ["C", "C++", "JS", "React", "Python", "SQL"],
-    hobbies: ["Custom ROMs", "Rooting", "Linux"] 
-};
-```
+<a href="https://github.com/LunarisPacman/packages_apps_Dialer/pull/2"><img src="pr.svg" width="100%" alt="Merged pull request to Lunaris AOSP Dialer: call filters in Recents"></a>
 
-</td>
-<td width="40%" valign="middle">
-<img src="terminal.svg" width="100%" alt="Terminal art"/>
-</td>
-</tr>
-</table>
+<sub>SELECTED WORK</sub>
 
-## 🛠️ Tech Stack
+<p>
+<a href="https://github.com/akarshit-21/ai-mood-music-curator"><img src="music.svg" width="49%" alt="AI Mood Music Curator"></a>
+<a href="https://github.com/akarshit-21/Adaptive-Skill-Path-Generator"><img src="skill.svg" width="49%" alt="Adaptive Skill Path Generator"></a>
+<a href="https://github.com/akarshit-21/pokemon-landing-page"><img src="pokemon.svg" width="49%" alt="Pokémon Landing Page"></a>
+<a href="https://github.com/akarshit-21/reload-agency-landing-page"><img src="reload.svg" width="49%" alt="Reload Agency Landing Page"></a>
+</p>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,js,react,py,html,css,tailwind,androidstudio,linux,mint,git,github,vscode&perline=7" alt="C, C++, JavaScript, React, Python, HTML, CSS, Tailwind, Android Studio, Linux, Mint, Git, GitHub, VS Code"/>
-</div>
+<sub>TOOLKIT</sub>
 
-## 🚀 Projects
-
-| Project | Built with |
-|---|---|
-| [ai-mood-music-curator](https://github.com/akarshit-21/ai-mood-music-curator) | JavaScript |
-| [Adaptive-Skill-Path-Generator](https://github.com/akarshit-21/Adaptive-Skill-Path-Generator) | JavaScript |
-| [ai-vibe-check](https://github.com/akarshit-21/ai-vibe-check) | — |
-| [pokemon-landing-page](https://github.com/akarshit-21/pokemon-landing-page) | HTML, CSS, Tailwind |
-| [reload-agency-landing-page](https://github.com/akarshit-21/reload-agency-landing-page) | HTML |
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akarshit-21&theme=tokyonight" width="100%" alt="Contribution graph"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akarshit-21&theme=tokyonight" width="49%" alt="Top languages by repo"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akarshit-21&theme=tokyonight" width="49%" alt="Top languages by commit"/>
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=100&section=footer" width="100%" alt=""/>
-</div>
+C · C++ · JavaScript · Python · SQL · React · HTML · CSS · Tailwind · Git · Linux · Android Studio
