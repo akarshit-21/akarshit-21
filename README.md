@@ -18,9 +18,9 @@ const akarshit = {
         "Android apps"
     ],
     learning: ["DSA", "JavaScript"],
-    code: ["C", "C++", "JS", "Python", "SQL"],
+    code: ["C", "C++", "JS", "React", "Python", "SQL"],
     hobbies: ["Custom ROMs", "Rooting", "Linux"],
-    hackathons: "SIH, team Rushliners"
+    hackathons: "Smart India Hackathon"
 };
 ```
 
@@ -34,7 +34,7 @@ const akarshit = {
 ## 🛠️ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,js,py,html,css,tailwind,androidstudio,linux,mint,git,github,vscode&perline=7" alt="C, C++, JavaScript, Python, HTML, CSS, Tailwind, Android Studio, Linux, Mint, Git, GitHub, VS Code"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,js,react,py,html,css,tailwind,androidstudio,linux,mint,git,github,vscode&perline=7" alt="C, C++, JavaScript, React, Python, HTML, CSS, Tailwind, Android Studio, Linux, Mint, Git, GitHub, VS Code"/>
 </div>
 
 ## 🚀 Projects
