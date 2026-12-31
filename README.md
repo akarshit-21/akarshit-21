@@ -19,8 +19,7 @@ const akarshit = {
     ],
     learning: ["DSA", "JavaScript"],
     code: ["C", "C++", "JS", "React", "Python", "SQL"],
-    hobbies: ["Custom ROMs", "Rooting", "Linux"],
-    hackathons: "Smart India Hackathon"
+    hobbies: ["Custom ROMs", "Rooting", "Linux"] 
 };
 ```
 
